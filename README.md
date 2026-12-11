@@ -33,4 +33,4 @@ If you use this code, please cite:
 
 ## Contact
 
-Mohammad Jafari, Robotics Engineering Program, Columbus State University
+Mohammad Jafari, Robotics Engineering, Columbus State University
